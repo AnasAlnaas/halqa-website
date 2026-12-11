@@ -269,7 +269,7 @@ window.HALQA_I18N = {
       'Yes. The first short session is a trial: we check your level, talk through your goal, and agree on a plan. You decide afterwards whether to continue.',
     'faq.qPrice': 'How much do lessons cost?',
     'faq.aPrice':
-      '$10 per lesson one-to-one, or $6 per student in a group, and the first lesson is free. These are the prices when you book with me directly on WhatsApp or Telegram; Preply sets its own price on its platform.',
+      '$16 per lesson one-to-one, or $12 per student in a group, and the first lesson is free. These are the prices when you book with me directly on WhatsApp or Telegram; Preply sets its own price on its platform.',
     'faq.qRiwayah': 'Which recitation (riwāyah) do you teach?',
     'faq.aRiwayah':
       'Qālūn ʿan Nāfiʿ, the riwāyah most read in Libya. Ḥafṣ ʿan ʿĀṣim, the most widespread riwāyah elsewhere, is not offered for now.',
@@ -545,7 +545,7 @@ window.HALQA_I18N = {
       'نعم. اللقاء الأول القصير تجريبي: نتحقّق من مستواك، ونتحدّث عن هدفك، ونتفق على خطة. ثم تقرّر بعده إن أردت الاستمرار.',
     'faq.qPrice': 'كم سعر الدروس؟',
     'faq.aPrice':
-      '10 دولارات للدرس الفردي، أو 6 دولارات لكل طالب في المجموعة، والدرس الأول مجاني. هذه أسعار الحجز المباشر معي عبر واتساب أو تلغرام؛ أما Preply فيحدّد سعره الخاص على منصّته.',
+      '16 دولارًا للدرس الفردي، أو 12 دولارًا لكل طالب في المجموعة، والدرس الأول مجاني. هذه أسعار الحجز المباشر معي عبر واتساب أو تلغرام؛ أما Preply فيحدّد سعره الخاص على منصّته.',
     'faq.qRiwayah': 'بأي رواية تُدرّس القرآن؟',
     'faq.aRiwayah':
       'برواية قالون عن نافع، وهي الرواية الأكثر قراءةً في ليبيا. أما رواية حفص عن عاصم، الأوسع انتشارًا في غيرها، فلا نُدرّسها في الوقت الحالي.',
@@ -631,7 +631,7 @@ window.HALQA_CONTACT = {
    One rate for private lessons and one for groups, per lesson, in US dollars,
    for lessons booked directly (Preply sets its own price). Each course card
    says which formats it offers with data-formats="private group" in
-   index.html, and shows "From $6" plus the private rate, or just the private
+   index.html, and shows "From $12" plus the private rate, or just the private
    rate. Set either value to null to hide it.
 
    If you change a price, also update the FAQ answer (faq.aPrice above, in
@@ -641,8 +641,8 @@ window.HALQA_CONTACT = {
 
 window.HALQA_PRICES = {
   currency: '$',
-  private: 10,
-  group: 6
+  private: 16,
+  group: 12
 };
 
 /* ==========================================================================

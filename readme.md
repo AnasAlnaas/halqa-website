@@ -7,7 +7,7 @@ framework, no CDN — you can open `index.html` in a browser and it works.
 
 ## Before you publish
 
-**1. Prices — live.** $10 per lesson one-to-one and $6 per student in a group,
+**1. Prices — live.** $16 per lesson one-to-one and $12 per student in a group,
 for lessons booked directly. Both numbers live in `window.HALQA_PRICES` at the
 bottom of `js/i18n.js`. Each course card says which formats it offers with
 `data-formats="private group"` in `index.html`. If you change a price, also
