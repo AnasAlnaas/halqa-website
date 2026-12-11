@@ -7,7 +7,7 @@ framework, no CDN — you can open `index.html` in a browser and it works.
 
 ## Before you publish
 
-**1. Prices — live.** $10 per lesson one-to-one and $6 per student in a group,
+**1. Prices — live.** $16 per lesson one-to-one and $12 per student in a group,
 for lessons booked directly. Both numbers live in `window.HALQA_PRICES` at the
 bottom of `js/i18n.js`. Each course card says which formats it offers with
 `data-formats="private group"` in `index.html`. If you change a price, also
@@ -46,6 +46,14 @@ serves a 111 KB WebP tile and a 171 KB full-size copy for the lightbox.
 
 To add more, see `IMAGES.md` — including the rules for wide tiles, which are
 fussier than ordinary photos.
+
+---
+
+**6. Kurrasa — linked.** A section before the gift panel points to
+`https://kurrasa.netlify.app/` (two links in that block of `index.html`) and
+says the Android app is coming soon (`kurrasa.android` in `js/i18n.js`, both
+languages). When the Android app is out, change that badge into a Google Play
+button.
 
 ---
 
@@ -191,6 +199,9 @@ tests the same query for the same reason.
 - the example chat in "How it works" replays itself while it is on screen
   (its words are `chat.*` in `js/i18n.js`);
 - cards, steps, reviews and photos arrive one after another (`.stagger`).
+- on phones, a message bar styled like the example chat slides up from the
+  bottom once the hero's WhatsApp button has scrolled away, and steps aside
+  over the contact section and footer (`.quick-chat`; words are `quick.*`).
 
 The looping ones (typing, chat) pause when they are off screen or the tab is
 hidden. Anyone with "reduce motion" switched on gets the finished, still page.

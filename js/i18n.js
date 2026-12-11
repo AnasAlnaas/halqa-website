@@ -255,6 +255,16 @@ window.HALQA_I18N = {
       'If you carry a significant portion of the Noble Qur’an in your memory, there is a standing discount on every course on this page. Mention it when you message and it is applied — no forms, no proof asked for.',
     'gift.mark': 'In appreciation of what you already carry.',
 
+    /* Kurrasa, the practice app */
+    'kurrasa.eyebrow': 'New · The Kurrasa app',
+    'kurrasa.title': 'Keep practising between lessons',
+    'kurrasa.text':
+      'Kurrasa is my Arabic exercise book: short drills on letters, word building, verb forms, word search and the Seerah, ten questions a round. Open it in your browser now.',
+    'kurrasa.cta': 'Open Kurrasa',
+    'kurrasa.android': 'Android app coming soon',
+    'kurrasa.round': 'Round 1 · 3 / 10',
+    'kurrasa.q': 'Which word is the plural of كِتَاب?',
+
     /* ---- faq ---- */
     'faq.eyebrow': 'Before you book',
     'faq.title': 'Questions students usually ask',
@@ -269,7 +279,7 @@ window.HALQA_I18N = {
       'Yes. The first short session is a trial: we check your level, talk through your goal, and agree on a plan. You decide afterwards whether to continue.',
     'faq.qPrice': 'How much do lessons cost?',
     'faq.aPrice':
-      '$10 per lesson one-to-one, or $6 per student in a group, and the first lesson is free. These are the prices when you book with me directly on WhatsApp or Telegram; Preply sets its own price on its platform.',
+      '$16 per lesson one-to-one, or $12 per student in a group, and the first lesson is free. These are the prices when you book with me directly on WhatsApp or Telegram; Preply sets its own price on its platform.',
     'faq.qRiwayah': 'Which recitation (riwāyah) do you teach?',
     'faq.aRiwayah':
       'Qālūn ʿan Nāfiʿ, the riwāyah most read in Libya. Ḥafṣ ʿan ʿĀṣim, the most widespread riwāyah elsewhere, is not offered for now.',
@@ -285,6 +295,12 @@ window.HALQA_I18N = {
     'faq.q7': 'What times are you available?',
     'faq.a7':
       'I teach across a wide spread of hours, from early morning through to late evening. Send me your city or your timezone and I will send back the slots that work.',
+    'faq.moreQ': 'Still have a question?',
+    'faq.moreCta': 'Ask me on WhatsApp',
+
+    /* The message bar that sits at the bottom of the screen on phones */
+    'quick.label': 'Message me — first lesson free',
+    'quick.aria': 'Book a free trial lesson on WhatsApp',
 
     /* ---- contact ---- */
     'contact.eyebrow': 'Get started',
@@ -531,6 +547,15 @@ window.HALQA_I18N = {
       'إن كنت تحمل جزءًا معتبرًا من القرآن الكريم في صدرك، فهناك خصم دائم على كل دورة في هذه الصفحة. اذكر ذلك في رسالتك فيُطبَّق — بلا استمارات ولا إثبات.',
     'gift.mark': 'تقديرًا لما تحمله في صدرك.',
 
+    'kurrasa.eyebrow': 'جديد · تطبيق كُرّاسة',
+    'kurrasa.title': 'واصِل التدرّب بين الدروس',
+    'kurrasa.text':
+      'كُرّاسة دفترُ تمارينَ عربيّةٍ قصيرةٍ أعددتُه لطلابي: الحروف، وبناء الكلمات، وتصريف الأفعال، والبحث عن الكلمات، والسيرة النبويّة، عشرةُ أسئلةٍ في كلّ جولة. افتحه الآن في متصفّحك.',
+    'kurrasa.cta': 'افتح كُرّاسة',
+    'kurrasa.android': 'تطبيق أندرويد قادمٌ قريبًا',
+    'kurrasa.round': 'الجولة الأولى · ٣ من ١٠',
+    'kurrasa.q': 'ما جمعُ كلمة «كِتَاب»؟',
+
     /* ---- faq ---- */
     'faq.eyebrow': 'قبل الحجز',
     'faq.title': 'أسئلة يطرحها الطلاب عادةً',
@@ -545,7 +570,7 @@ window.HALQA_I18N = {
       'نعم. اللقاء الأول القصير تجريبي: نتحقّق من مستواك، ونتحدّث عن هدفك، ونتفق على خطة. ثم تقرّر بعده إن أردت الاستمرار.',
     'faq.qPrice': 'كم سعر الدروس؟',
     'faq.aPrice':
-      '10 دولارات للدرس الفردي، أو 6 دولارات لكل طالب في المجموعة، والدرس الأول مجاني. هذه أسعار الحجز المباشر معي عبر واتساب أو تلغرام؛ أما Preply فيحدّد سعره الخاص على منصّته.',
+      '16 دولارًا للدرس الفردي، أو 12 دولارًا لكل طالب في المجموعة، والدرس الأول مجاني. هذه أسعار الحجز المباشر معي عبر واتساب أو تلغرام؛ أما Preply فيحدّد سعره الخاص على منصّته.',
     'faq.qRiwayah': 'بأي رواية تُدرّس القرآن؟',
     'faq.aRiwayah':
       'برواية قالون عن نافع، وهي الرواية الأكثر قراءةً في ليبيا. أما رواية حفص عن عاصم، الأوسع انتشارًا في غيرها، فلا نُدرّسها في الوقت الحالي.',
@@ -561,6 +586,11 @@ window.HALQA_I18N = {
     'faq.q7': 'ما أوقات توفّرك؟',
     'faq.a7':
       'أُدرّس في مدى واسع من الساعات، من الصباح الباكر إلى آخر المساء. أرسل لي مدينتك أو توقيتك وأرسل لك الأوقات المتاحة.',
+    'faq.moreQ': 'أبقِيَ لديك سؤال؟',
+    'faq.moreCta': 'اسألني عبر واتساب',
+
+    'quick.label': 'راسِلني، والدرسُ الأوّل مجّاني',
+    'quick.aria': 'احجز درسًا تجريبيًّا مجّانيًّا عبر واتساب',
 
     /* ---- contact ---- */
     'contact.eyebrow': 'لنبدأ',
@@ -631,7 +661,7 @@ window.HALQA_CONTACT = {
    One rate for private lessons and one for groups, per lesson, in US dollars,
    for lessons booked directly (Preply sets its own price). Each course card
    says which formats it offers with data-formats="private group" in
-   index.html, and shows "From $6" plus the private rate, or just the private
+   index.html, and shows "From $12" plus the private rate, or just the private
    rate. Set either value to null to hide it.
 
    If you change a price, also update the FAQ answer (faq.aPrice above, in
@@ -641,8 +671,8 @@ window.HALQA_CONTACT = {
 
 window.HALQA_PRICES = {
   currency: '$',
-  private: 10,
-  group: 6
+  private: 16,
+  group: 12
 };
 
 /* ==========================================================================
