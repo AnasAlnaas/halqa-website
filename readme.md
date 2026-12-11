@@ -191,6 +191,9 @@ tests the same query for the same reason.
 - the example chat in "How it works" replays itself while it is on screen
   (its words are `chat.*` in `js/i18n.js`);
 - cards, steps, reviews and photos arrive one after another (`.stagger`).
+- on phones, a message bar styled like the example chat slides up from the
+  bottom once the hero's WhatsApp button has scrolled away, and steps aside
+  over the contact section and footer (`.quick-chat`; words are `quick.*`).
 
 The looping ones (typing, chat) pause when they are off screen or the tab is
 hidden. Anyone with "reduce motion" switched on gets the finished, still page.

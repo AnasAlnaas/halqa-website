@@ -850,6 +850,60 @@
      Small things
      ------------------------------------------------------------------ */
 
+  /* ------------------------------------------------------------------
+     Quick message bar (phones only — the CSS hides it from 980px up).
+     Shown once the hero's WhatsApp button has scrolled out of view, and
+     hidden again while the contact section or the footer is on screen, so
+     it never sits on top of the buttons it duplicates.
+     ------------------------------------------------------------------ */
+  function initQuickChat() {
+    var bar = document.querySelector('.quick-chat');
+    if (!bar || !('IntersectionObserver' in window)) return;
+
+    var heroCta = document.querySelector('.hero .btn--whatsapp');
+    var blockers = document.querySelectorAll('#contact, .footer');
+    var pastHero = false;
+    var blocked = {};
+
+    bar.hidden = false;
+
+    function update() {
+      var anyBlocked = Object.keys(blocked).some(function (k) { return blocked[k]; });
+      var show = pastHero && !anyBlocked;
+      bar.classList.toggle('is-shown', show);
+      /* Off-screen, it should not be reachable with the keyboard either */
+      if (show) {
+        bar.removeAttribute('tabindex');
+        bar.removeAttribute('aria-hidden');
+      } else {
+        bar.setAttribute('tabindex', '-1');
+        bar.setAttribute('aria-hidden', 'true');
+      }
+    }
+
+    if (heroCta) {
+      new IntersectionObserver(function (entries) {
+        var entry = entries[entries.length - 1];
+        /* "Past" only when it left through the top, not before reaching it */
+        pastHero = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+        update();
+      }).observe(heroCta);
+    } else {
+      pastHero = true;
+    }
+
+    for (var i = 0; i < blockers.length; i++) {
+      (function (node, key) {
+        new IntersectionObserver(function (entries) {
+          blocked[key] = entries[entries.length - 1].isIntersecting;
+          update();
+        }).observe(node);
+      })(blockers[i], 'b' + i);
+    }
+
+    update();
+  }
+
   function initYear() {
     var slot = document.getElementById('year');
     if (slot) slot.textContent = String(new Date().getFullYear());
@@ -871,6 +925,7 @@
     initStats();
     initTyper();
     initChat();
+    initQuickChat();
     initYear();
   });
 })();

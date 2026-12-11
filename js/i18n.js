@@ -285,6 +285,12 @@ window.HALQA_I18N = {
     'faq.q7': 'What times are you available?',
     'faq.a7':
       'I teach across a wide spread of hours, from early morning through to late evening. Send me your city or your timezone and I will send back the slots that work.',
+    'faq.moreQ': 'Still have a question?',
+    'faq.moreCta': 'Ask me on WhatsApp',
+
+    /* The message bar that sits at the bottom of the screen on phones */
+    'quick.label': 'Message me — first lesson free',
+    'quick.aria': 'Book a free trial lesson on WhatsApp',
 
     /* ---- contact ---- */
     'contact.eyebrow': 'Get started',
@@ -561,6 +567,11 @@ window.HALQA_I18N = {
     'faq.q7': 'ما أوقات توفّرك؟',
     'faq.a7':
       'أُدرّس في مدى واسع من الساعات، من الصباح الباكر إلى آخر المساء. أرسل لي مدينتك أو توقيتك وأرسل لك الأوقات المتاحة.',
+    'faq.moreQ': 'أبقِيَ لديك سؤال؟',
+    'faq.moreCta': 'اسألني عبر واتساب',
+
+    'quick.label': 'راسِلني، والدرسُ الأوّل مجّاني',
+    'quick.aria': 'احجز درسًا تجريبيًّا مجّانيًّا عبر واتساب',
 
     /* ---- contact ---- */
     'contact.eyebrow': 'لنبدأ',
