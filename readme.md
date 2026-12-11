@@ -49,6 +49,14 @@ fussier than ordinary photos.
 
 ---
 
+**6. Kurrasa — linked.** A section before the gift panel points to
+`https://kurrasa.netlify.app/` (two links in that block of `index.html`) and
+says the Android app is coming soon (`kurrasa.android` in `js/i18n.js`, both
+languages). When the Android app is out, change that badge into a Google Play
+button.
+
+---
+
 ## Claims you have approved
 
 Confirmed by you, and safe to leave on the page: the **first lesson is free**,

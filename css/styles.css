@@ -2163,6 +2163,123 @@ html.js .reveal.is-visible .preply-card__logo {
 }
 
 /* --------------------------------------------------------------------------
+   13b. Kurrasa — the practice app
+   Text on one side, a sample question on the other. The question card is
+   drawn like the example chat window: same background, border, header bar
+   and bubble-shaped answers.
+   -------------------------------------------------------------------------- */
+
+.kurrasa {
+  display: grid;
+  gap: clamp(1.75rem, 1rem + 3vw, 3.5rem);
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .kurrasa {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.kurrasa__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-block-start: 1.5rem;
+}
+
+.kurrasa__card {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  margin-inline: auto;
+  overflow: hidden;
+  background: var(--chat-bg);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.kurrasa__card:hover {
+  transform: translateY(-3px);
+}
+
+.kurrasa__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: 0.8rem;
+}
+
+.kurrasa__head strong {
+  font-family: var(--font-arabic-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.kurrasa__progress {
+  display: block;
+  height: 4px;
+  background: var(--line);
+}
+
+.kurrasa__progress i {
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: var(--whatsapp);
+}
+
+.kurrasa__q {
+  display: block;
+  margin: 1.1rem 1rem 0;
+  padding: 0.65rem 0.9rem;
+  max-width: 88%;
+  background: var(--bubble-them);
+  border-radius: 14px;
+  border-end-start-radius: 4px;
+  box-shadow: var(--shadow-sm);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.kurrasa__opts {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.kurrasa__opt {
+  display: block;
+  padding: 0.55rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-arabic-display);
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.kurrasa__opt.is-right {
+  background: var(--bubble-me);
+  border-color: var(--whatsapp);
+}
+
+/* Arrows point the way you read: flip them in Arabic */
+[dir='rtl'] .btn svg:has(use[href='#i-arrow']) {
+  transform: scaleX(-1);
+}
+
+/* --------------------------------------------------------------------------
    14. Gift panel
    -------------------------------------------------------------------------- */
 

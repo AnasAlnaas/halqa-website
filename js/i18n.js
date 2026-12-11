@@ -255,6 +255,16 @@ window.HALQA_I18N = {
       'If you carry a significant portion of the Noble Qur’an in your memory, there is a standing discount on every course on this page. Mention it when you message and it is applied — no forms, no proof asked for.',
     'gift.mark': 'In appreciation of what you already carry.',
 
+    /* Kurrasa, the practice app */
+    'kurrasa.eyebrow': 'New · The Kurrasa app',
+    'kurrasa.title': 'Keep practising between lessons',
+    'kurrasa.text':
+      'Kurrasa is my Arabic exercise book: short drills on letters, word building, verb forms, word search and the Seerah, ten questions a round. Open it in your browser now.',
+    'kurrasa.cta': 'Open Kurrasa',
+    'kurrasa.android': 'Android app coming soon',
+    'kurrasa.round': 'Round 1 · 3 / 10',
+    'kurrasa.q': 'Which word is the plural of كِتَاب?',
+
     /* ---- faq ---- */
     'faq.eyebrow': 'Before you book',
     'faq.title': 'Questions students usually ask',
@@ -536,6 +546,15 @@ window.HALQA_I18N = {
     'gift.text':
       'إن كنت تحمل جزءًا معتبرًا من القرآن الكريم في صدرك، فهناك خصم دائم على كل دورة في هذه الصفحة. اذكر ذلك في رسالتك فيُطبَّق — بلا استمارات ولا إثبات.',
     'gift.mark': 'تقديرًا لما تحمله في صدرك.',
+
+    'kurrasa.eyebrow': 'جديد · تطبيق كُرّاسة',
+    'kurrasa.title': 'واصِل التدرّب بين الدروس',
+    'kurrasa.text':
+      'كُرّاسة دفترُ تمارينَ عربيّةٍ قصيرةٍ أعددتُه لطلابي: الحروف، وبناء الكلمات، وتصريف الأفعال، والبحث عن الكلمات، والسيرة النبويّة، عشرةُ أسئلةٍ في كلّ جولة. افتحه الآن في متصفّحك.',
+    'kurrasa.cta': 'افتح كُرّاسة',
+    'kurrasa.android': 'تطبيق أندرويد قادمٌ قريبًا',
+    'kurrasa.round': 'الجولة الأولى · ٣ من ١٠',
+    'kurrasa.q': 'ما جمعُ كلمة «كِتَاب»؟',
 
     /* ---- faq ---- */
     'faq.eyebrow': 'قبل الحجز',
